@@ -34,6 +34,7 @@ const server = http.createServer((req, res) => {
   else if (path === "/v3" || path === "/v3/") req.url = "/v3/index.html";
   else if (path === "/v4" || path === "/v4/") req.url = "/v4/index.html";
   else if (path === "/v5" || path === "/v5/") req.url = "/v5/index.html";
+  else if (path === "/token" || path === "/token/") req.url = "/v5/token.html";
 
   serveStatic(req, res);
 });
